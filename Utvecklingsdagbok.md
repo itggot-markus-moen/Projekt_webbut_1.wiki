@@ -1,3 +1,18 @@
+# 2018-01-26
+
+## Vad har jag gjort idag?
+
+* Börjat med hemsidan
+* Börjat med grid, header och nav
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har förfriskat mitt minne om hur man skriver html och css.
+
+## Vad ska jag göra nästa gång?
+
+Nästa gång så ska jag fortsätta med startsidan och förmodligen börja med andra sidor. Jag kommer förmodligen att ha gjort ett färgschema till nästa gång så att sidorna kan se fina ut.
+
 # 2018-01-19
 
 ## Vad har jag gjort idag?
