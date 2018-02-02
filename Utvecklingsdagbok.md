@@ -1,3 +1,20 @@
+# 2018-02-02
+
+## Vad har jag gjort idag?
+
+* Lagt till ordentliga färger
+* Gjort loggan
+* Lagt till borders, en main och en footer.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig skillnaden mellan borders och outlines, och har man använder dem.
+
+## Vad ska jag göra nästa gång?
+
+Jag ska färdigställa startsidan och börja med andra sidor (förmodligen inloggning).
+
+
 # 2018-01-26
 
 ## Vad har jag gjort idag?
@@ -12,6 +29,7 @@ Jag har förfriskat mitt minne om hur man skriver html och css.
 ## Vad ska jag göra nästa gång?
 
 Nästa gång så ska jag fortsätta med startsidan och förmodligen börja med andra sidor. Jag kommer förmodligen att ha gjort ett färgschema till nästa gång så att sidorna kan se fina ut.
+
 
 # 2018-01-19
 
