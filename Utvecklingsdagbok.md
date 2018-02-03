@@ -1,3 +1,18 @@
+# 2018-02-03
+
+## Vad har jag gjort idag?
+
+Jag jobbade lite hemma för att kunna använda sidan till gränssnittsdesignen. Jag lade till en bild till startsidan och ändrade mitt grid lite grann för att få plats med mer saker.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Det var svårt att få bilderna att passa där jag ville att de skulle passa.
+
+## Vad ska jag göra nästa gång?
+
+Jag ska börja med andra sidor (förmodligen inloggning).
+
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
