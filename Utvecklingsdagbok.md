@@ -1,3 +1,18 @@
+# 2018-02-09
+
+## Vad har jag gjort idag?
+
+Jag har mixtrat med mina knappar/länkar. Länken i headern fungerar, men jag behöver fixa de i min nav. Börjat lite smått med nästa sida.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig hur man får en länk att se ut som en knapp. Det var svårt och den fungerar inte i chrome.
+
+## Vad ska jag göra nästa gång?
+
+Fixa mina knappar. Göra inloggning.
+
+
 # 2018-02-03
 
 ## Vad har jag gjort idag?
