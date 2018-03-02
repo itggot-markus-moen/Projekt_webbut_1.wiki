@@ -1,3 +1,18 @@
+# 2018-03-02
+
+## Vad har jag gjort idag?
+
+Jag har fixat mina knappar, gjort klart hemsidan och logga in sidan. Nästan klar med registreringssidan.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig hur man får en knapp att fungera som en länk (genom att lägga knappen i länken och inte tvärt om).
+
+## Vad ska jag göra nästa gång?
+
+Vara klar. Göra klart registrering. Göra kvarstående sidor.
+
+
 # 2018-02-09
 
 ## Vad har jag gjort idag?
