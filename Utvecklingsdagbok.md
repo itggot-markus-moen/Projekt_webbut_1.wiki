@@ -1,3 +1,18 @@
+# 2018-03-07
+
+## Vad har jag gjort idag?
+
+Jag hittade problemet till att en knapp var på fel plats och lagt till öppettider filen.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Att se till så att man faktiskt skriver css för den saken som man tänker att man skriver för.
+
+## Vad ska jag göra nästa gång?
+
+Fixa öppettider, lokaler och om oss. Möjligtvis försöka lägga till lite Javascript om jag har tid.
+
+
 # 2018-03-02
 
 ## Vad har jag gjort idag?
