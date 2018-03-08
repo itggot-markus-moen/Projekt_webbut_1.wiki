@@ -1,3 +1,17 @@
+# 2018-03-08
+
+## Vad har jag gjort idag?
+
+Idag så har jag färdigställt de sidor som var kvar, alltså öppettider, lokaler och om oss.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig att man kan använda height och width på bilder och så vilket jag inte hade tänkt på tidigare.
+
+## Vad ska jag göra nästa gång?
+
+Ingenting för jag är klar! Dock om jag ska förbättra någon gång senare så skulle lite Javascript kunna läggas till, lämpligtvis på kartan så att den går att "använda".
+
 # 2018-03-07
 
 ## Vad har jag gjort idag?
@@ -10,7 +24,7 @@ Att se till så att man faktiskt skriver css för den saken som man tänker att 
 
 ## Vad ska jag göra nästa gång?
 
-Fixa öppettider, lokaler och om oss. Möjligtvis försöka lägga till lite Javascript om jag har tid.
+Fixa öppettider, lokaler och om oss.
 
 
 # 2018-03-02
