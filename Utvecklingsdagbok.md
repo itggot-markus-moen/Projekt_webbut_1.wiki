@@ -1,3 +1,18 @@
+# 2018-03-16
+
+## Vad har jag gjort idag?
+
+Jag har lagt till stasis och sass till mina filer.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig bättre hur man använder stasis och sass.
+
+## Vad ska jag göra nästa gång?
+
+Jag ska göra en bild (lämpligtvis en katt som lyfter vikter) för att få minst en psd-fil. Jag ska också försöka få in google maps på min sida.
+
+
 # 2018-03-08
 
 ## Vad har jag gjort idag?
