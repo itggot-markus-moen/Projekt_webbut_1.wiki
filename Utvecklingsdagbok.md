@@ -1,3 +1,18 @@
+# 2018-03-23
+
+## Vad har jag gjort idag?
+
+Jag har lagt till google maps till min sida.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig hur man lägger till google maps och jag har lärt mig lite nytt om sass.
+
+## Vad ska jag göra nästa gång?
+
+Jag ska göra en bild, lägga till media queries och fixa något script.
+
+
 # 2018-03-16
 
 ## Vad har jag gjort idag?
