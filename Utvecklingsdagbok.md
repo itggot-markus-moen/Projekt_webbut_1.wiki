@@ -1,3 +1,18 @@
+# 2018-03-28
+
+## Vad har jag gjort idag?
+
+Jag har photoshopat en bild och lagt till lite grundläggande mediaqueries. 
+
+## Vad har jag lärt mig/ vad var svårt?
+
+Jag har förbättrat mina photoshop kunskaper.
+
+## Vad ska jag göra nästa gång? 
+
+Jag skulle kunna förbättra mina mediaqueries, men då det inte finns någon tid kvar så finns det ingen nästa gång.
+
+
 # 2018-03-23
 
 ## Vad har jag gjort idag?
